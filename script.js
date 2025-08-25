@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function updateDisplay() {
         currentOperandElement.textContent = currentOperand;
         if (operation != null) {
-            previousOperandElement.textContent = ${previousOperand} ${getOperationSymbol(operation)};
+            previousOperandElement.textContent = `${previousOperand} ${getOperationSymbol(operation)}`;
         } else {
             previousOperandElement.textContent = previousOperand;
         }
